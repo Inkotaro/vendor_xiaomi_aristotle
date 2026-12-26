@@ -17,58 +17,6 @@ any software that is unrelated to enhancing end-user experience. -->
             </FPS>
         </Activity>
     </Package>
-    <Package name="com.tencent.tmgp.sgame">
-        <Activity name="Common">
-            <FPS value="Common">
-                <data cmd="PERF_RES_POWERHAL_WHITELIST_APP_LAUNCH_TIME_COLD" param1="15000"></data>
-                <data cmd="PERF_RES_NET_NETD_BOOST_UID" param1="1"></data>
-                <data cmd="PERF_RES_NET_MD_WEAK_SIG_OPT" param1="1"></data>
-                <data cmd="PERF_RES_NET_WIFI_LOW_LATENCY" param1="1"></data>
-                <data cmd="PERF_RES_NET_BT_AUDIO_LOW_LATENCY" param1="1"></data>
-                <data cmd="PERF_RES_NET_MD_HSR_MODE" param1="1"></data>
-                <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
-                <data cmd="PERF_RES_FPS_GBE1_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_FPS_GBE2_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_FPS_GBE2_TIMER2_MS" param1="3000"></data>
-                <data cmd="PERF_RES_FPS_GBE2_MAX_BOOST_CNT" param1="2"></data>
-                <data cmd="PERF_RES_FPS_FPSGO_IDLEPREFER" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P" param1="0"></data>
-                <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="0"></data>
-                <data cmd="PERF_RES_FRS_ENABLE" param1="0"></data>
-                <data cmd="PERF_RES_THERMAL_POLICY" param1="0"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X" param1="-20"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="100"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="50"></data>
-                <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="100"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="2"></data>
-                <data cmd="PERF_RES_DRAM_CM_MGR_AGGRESSIVE" param1="2"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="800000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="800000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="800000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1600000"></data>
-            </FPS>
-            <FPS value="60">
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2350000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2350000"></data>
-            </FPS>
-            <FPS value="90">
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2550000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2550000"></data>
-            </FPS>
-            <FPS value="120">
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2750000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2750000"></data>
-            </FPS>
-        </Activity>
-        <Activity name="com.ryg.dynamicload.DLProxyActivity">
-            <FPS value="Common">
-                <data cmd="PERF_RES_SCHED_UCLAMP_MAX_TA" param1="96"></data>
-                <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="56"></data>
-            </FPS>
-        </Activity>
-    </Package>
     <Package name="com.tencent.lolm">
         <Activity name="Common">
             <FPS value="Common">
@@ -171,6 +119,9 @@ any software that is unrelated to enhancing end-user experience. -->
     <Package name="com.mobile.legends">
         <Activity name="Common">
             <FPS value="Common">
+              <WINDOW mode="Common">
+                <data cmd="PERF_RES_FPS_FPSGO_CONTROL_BY_PID" param1="1"></data>
+                <data cmd="PERF_RES_FPS_FSTBV2_ENABLE_BY_PID" param1="1"></data>
                 <data cmd="PERF_RES_POWERHAL_WHITELIST_APP_LAUNCH_TIME_COLD" param1="15000"></data>
                 <data cmd="PERF_RES_NET_NETD_BOOST_UID" param1="1"></data>
                 <data cmd="PERF_RES_NET_MD_WEAK_SIG_OPT" param1="1"></data>
@@ -184,53 +135,60 @@ any software that is unrelated to enhancing end-user experience. -->
                 <data cmd="PERF_RES_FRS_ENABLE" param1="1"></data>
                 <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_IDLEPREFER" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P" param1="0"></data>
+                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P_BY_PID" param1="0"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_THRM_TEMP_TH" param1="30"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_THRM_LIMIT_CPU" param1="7"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_THRM_SUB_CPU" param1="5"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
                 <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="0"></data>
+              </WINDOW>
             </FPS>
             <FPS value="60">
+              <WINDOW mode="Common">
                 <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ" param1="1950000"></data>
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ_M" param1="1850000"></data>
                 <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="40"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="4"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP_BY_PID" param1="4"></data>
+              </WINDOW>
             </FPS>
             <FPS value="90">
+              <WINDOW mode="Common">
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ" param1="2350000"></data>
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ_M" param1="2350000"></data>
                 <data cmd="PERF_RES_FRS_ENABLE" param1="0"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
                 <data cmd="PERF_RES_THERMAL_POLICY" param1="0"></data>
                 <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="70"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="40"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="50"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X" param1="-20"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_SEC_PCT" param1="10"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_STEP" param1="10"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="3"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_QUOTA_PCT" param1="10"></data>
+                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N_BY_PID" param1="40"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT_BY_PID" param1="50"></data>
+                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X_BY_PID" param1="-20"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_UP_SEC_PCT_BY_PID" param1="10"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_UP_STEP_BY_PID" param1="10"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP_BY_PID" param1="3"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_QUOTA_PCT_BY_PID" param1="10"></data>
+              </WINDOW>
             </FPS>
             <FPS value="120">
+              <WINDOW mode="Common">
                 <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="100"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="40"></data>
+                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N_BY_PID" param1="100"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT_BY_PID" param1="40"></data>
                 <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="70"></data>
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ" param1="2350000"></data>
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ" param1="2350000"></data>
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ_M" param1="2450000"></data>
                 <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ_M" param1="2450000"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X" param1="-20"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_SEC_PCT" param1="10"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_STEP" param1="10"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="3"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_QUOTA_PCT" param1="10"></data>
+                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X_BY_PID" param1="-20"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_UP_SEC_PCT_BY_PID" param1="10"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_UP_STEP_BY_PID" param1="10"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP_BY_PID" param1="3"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_QUOTA_PCT_BY_PID" param1="10"></data>
+              </WINDOW>
             </FPS>
         </Activity>
-    </Package>
+    </Package>  
     <Package name="com.tencent.tmgp.pubgmhd">
         <Activity name="Common">
             <FPS value="Common">
@@ -280,46 +238,50 @@ any software that is unrelated to enhancing end-user experience. -->
     <Package name="com.tencent.ig">
         <Activity name="Common">
             <FPS value="Common">
-                <data cmd="PERF_RES_POWERHAL_WHITELIST_APP_LAUNCH_TIME_COLD" param1="15000"></data>
-                <data cmd="PERF_RES_NET_NETD_BOOST_UID" param1="1"></data>
-                <data cmd="PERF_RES_NET_MD_WEAK_SIG_OPT" param1="1"></data>
-                <data cmd="PERF_RES_NET_WIFI_LOW_LATENCY" param1="1"></data>
-                <data cmd="PERF_RES_NET_BT_AUDIO_LOW_LATENCY" param1="1"></data>
-                <data cmd="PERF_RES_NET_MD_HSR_MODE" param1="1"></data>
-                <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
-                <data cmd="PERF_RES_FPS_GBE1_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_FPS_GBE2_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_FPS_GBE2_TIMER2_MS" param1="3000"></data>
-                <data cmd="PERF_RES_FPS_GBE2_MAX_BOOST_CNT" param1="2"></data>
-                <data cmd="PERF_RES_FPS_FPSGO_IDLEPREFER" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P" param1="0"></data>
-                <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="0"></data>
-                <data cmd="PERF_RES_FRS_ENABLE" param1="0"></data>
-                <data cmd="PERF_RES_THERMAL_POLICY" param1="0"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X" param1="-20"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="100"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="50"></data>
-                <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="100"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="2"></data>
-                <data cmd="PERF_RES_DRAM_CM_MGR_AGGRESSIVE" param1="2"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="800000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="800000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="800000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1600000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2750000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2750000"></data>
+                <WINDOW mode="Common">
+                   <data cmd="PERF_RES_POWERHAL_WHITELIST_APP_LAUNCH_TIME_COLD" param1="15000"></data>
+                   <data cmd="PERF_RES_NET_NETD_BOOST_UID" param1="1"></data>
+                   <data cmd="PERF_RES_NET_MD_WEAK_SIG_OPT" param1="1"></data>
+                   <data cmd="PERF_RES_NET_WIFI_LOW_LATENCY" param1="1"></data>
+                   <data cmd="PERF_RES_NET_BT_AUDIO_LOW_LATENCY" param1="1"></data>
+                   <data cmd="PERF_RES_NET_MD_HSR_MODE" param1="1"></data>
+                   <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+                   <data cmd="PERF_RES_FPS_GBE1_ENABLE" param1="1"></data>
+                   <data cmd="PERF_RES_FPS_GBE2_ENABLE" param1="1"></data>
+                   <data cmd="PERF_RES_FPS_GBE2_TIMER2_MS" param1="3000"></data>
+                   <data cmd="PERF_RES_FPS_GBE2_MAX_BOOST_CNT" param1="2"></data>
+                   <data cmd="PERF_RES_FPS_FPSGO_IDLEPREFER" param1="1"></data>
+                   <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P" param1="0"></data>
+                   <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
+                   <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
+                   <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="0"></data>
+                   <data cmd="PERF_RES_FRS_ENABLE" param1="0"></data>
+                   <data cmd="PERF_RES_THERMAL_POLICY" param1="0"></data>
+                   <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X" param1="-20"></data>
+                   <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="100"></data>
+                   <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="50"></data>
+                   <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="100"></data>
+                   <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="2"></data>
+                   <data cmd="PERF_RES_DRAM_CM_MGR_AGGRESSIVE" param1="2"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="800000"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="800000"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="800000"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1600000"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2750000"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2750000"></data>
+              </WINDOW>
             </FPS>
         </Activity>
         <Activity name="com.ryg.dynamicload.DLProxyProcessActivity">
             <FPS value="Common">
-                <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
-                <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="52"></data>
-                <data cmd="PERF_RES_SCHED_UCLAMP_MIN_BG" param1="45"></data>
-                <data cmd="PERF_RES_SCHED_UCLAMP_MIN_FG" param1="52"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+                <WINDOW mode="Common">
+                   <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+                   <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="52"></data>
+                   <data cmd="PERF_RES_SCHED_UCLAMP_MIN_BG" param1="45"></data>
+                   <data cmd="PERF_RES_SCHED_UCLAMP_MIN_FG" param1="52"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+                   <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+                </WINDOW>
             </FPS>
         </Activity>
     </Package>
@@ -748,19 +710,55 @@ any software that is unrelated to enhancing end-user experience. -->
             </FPS>
         </Activity>
     </Package>
-    <Package name="com.riotgames.league.wildrift">
+   <Package name="com.riotgames.league.wildrift">
         <Activity name="Common">
             <FPS value="Common">
-                <data cmd="PERF_RES_FRS_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="40"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="3"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="40"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_SEC_PCT" param1="15"></data>
-                <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1400000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="1000000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="1300000"></data>
+               <WINDOW mode="Common">
+                  <data cmd="PERF_RES_FPS_FPSGO_CONTROL_BY_PID" param1="1"></data>
+                  <data cmd="PERF_RES_FPS_FSTBV2_ENABLE_BY_PID" param1="1"></data>
+                  <data cmd="PERF_RES_FRS_ENABLE" param1="1"></data>
+                  <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                  <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="40"></data>
+                  <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP_BY_PID" param1="3"></data>
+                  <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT_BY_PID" param1="40"></data>
+                  <data cmd="PERF_RES_FPS_FBT_GCC_UP_SEC_PCT_BY_PID" param1="15"></data>
+                  <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
+               </WINDOW>
+            </FPS>
+            <FPS value="30">
+               <WINDOW mode="Common">
+                  <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1000000"></data>
+                  <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="1500000"></data>
+                  <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="1500000"></data>
+              </WINDOW>
+            </FPS>
+            <FPS value="40">
+              <WINDOW mode="Common">
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1000000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="1500000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="1500000"></data>
+              </WINDOW>
+            </FPS>
+            <FPS value="60">
+              <WINDOW mode="Common">
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1000000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="1500000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="1500000"></data>
+              </WINDOW>
+            </FPS>
+            <FPS value="90">
+              <WINDOW mode="Common">
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1000000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2300000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2300000"></data>
+              </WINDOW>
+            </FPS>
+            <FPS value="120">
+              <WINDOW mode="Common">
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1000000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2750000"></data>
+                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2750000"></data>
+              </WINDOW>
             </FPS>
         </Activity>
     </Package>
@@ -862,9 +860,12 @@ any software that is unrelated to enhancing end-user experience. -->
            </FPS>
         </Activity>
     </Package>
-    <Package name="com.miHoYo.GenshinImpact">
+     <Package name="com.miHoYo.GenshinImpact">
         <Activity name="Common">
             <FPS value="Common">
+               <WINDOW mode="Common">
+                <data cmd="PERF_RES_FPS_FPSGO_CONTROL_BY_PID" param1="1"></data>
+                <data cmd="PERF_RES_FPS_FSTBV2_ENABLE_BY_PID" param1="1"></data>
                 <data cmd="PERF_RES_POWERHAL_WHITELIST_APP_LAUNCH_TIME_COLD" param1="15000"></data>
                 <data cmd="PERF_RES_NET_NETD_BOOST_UID" param1="1"></data>
                 <data cmd="PERF_RES_NET_MD_WEAK_SIG_OPT" param1="1"></data>
@@ -876,32 +877,37 @@ any software that is unrelated to enhancing end-user experience. -->
                 <data cmd="PERF_RES_FPS_GBE2_ENABLE" param1="1"></data>
                 <data cmd="PERF_RES_FPS_GBE2_TIMER2_MS" param1="3000"></data>
                 <data cmd="PERF_RES_FPS_GBE2_MAX_BOOST_CNT" param1="2"></data>
-                <data cmd="PERF_RES_FPS_GBE_CPU_0" param1="1500000"></data>
-                <data cmd="PERF_RES_FPS_GBE_CPU_1" param1="2350000"></data>
-                <data cmd="PERF_RES_FPS_GBE_CPU_2" param1="2350000"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_IDLEPREFER" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P" param1="0"></data>
+                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P_BY_PID" param1="0"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
                 <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="0"></data>
                 <data cmd="PERF_RES_FRS_ENABLE" param1="0"></data>
                 <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ" param1="2350000"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ" param1="2350000"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ_M" param1="2350000"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ_M" param1="2350000"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X" param1="-20"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="100"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="50"></data>
-                <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="100"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="2"></data>
+                <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ2CAP_BY_PID" param1="2250000"></data>
+                <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ2CAP_BY_PID" param1="2450000"></data>
+                <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ2CAP_M_BY_PID" param1="2050000"></data>
+                <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ2CAP_M_BY_PID" param1="2250000"></data>
+                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_X_BY_PID " param1="-20"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT_BY_PID" param1="50"></data>
+                <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="25"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP_BY_PID" param1="2"></data>
                 <data cmd="PERF_RES_DRAM_CM_MGR_AGGRESSIVE" param1="2"></data>
                 <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1050000"></data>
                 <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1050000"></data>
                 <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="1050000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1600000"></data>
-                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2750000"></data>
+                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1400000"></data>
+                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2350000"></data>
                 <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2750000"></data>
+                <data cmd="PERF_RES_FPS_FBT_BOOST_AFFINITY_BY_PID" param1="3"></data>
+                <data cmd="PERF_RES_FPS_FBT_BOOST_VIP_BY_PID" param1="2"></data>
+                <data cmd="PERF_RES_FPS_FBT_VIP_MASK_BY_PID" param1="4"></data>
+                <data cmd="PERF_RES_FPS_FBT_SET_VVIP_BY_PID" param1="1"></data>
+                <data cmd="PERF_RES_FPS_FBT_EXPECTED_FPS_MARGIN_BY_PID" param1="-6"></data>
+                <data cmd="PERF_RES_DRAM_CM_MGR_DRAM_OPP_CEIL" param1="3"></data>
+                <data cmd="PERF_RES_GPU_FREQ_MAX" param1="12"></data>
+                <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
+                <data cmd="PERF_RES_FPS_FBT_GCC_ENABLE_BY_PID" param1="2"></data>
+              </WINDOW>
            </FPS>
         </Activity>
     </Package>
@@ -1499,34 +1505,51 @@ any software that is unrelated to enhancing end-user experience. -->
             </FPS>
         </Activity>
    </Package>
-    <Package name="com.activision.callofduty.shooter">
+   <Package name="com.activision.callofduty.shooter">
         <Activity name="Common">
             <FPS value="Common">
-                <data cmd="PERF_RES_FRS_ENABLE" param1="1"></data>
-                <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
-                <data cmd="PERF_RES_DRAM_CM_MGR_AGGRESSIVE" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="50"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P" param1="0"></data>
-                <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="50"></data>
-                <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
-            </FPS>
-            <FPS value="60">
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_QUOTA_PCT" param1="7"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="5"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="20"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ" param1="2600000"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ" param1="2750000"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ_M" param1="2600000"></data>
-                <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ_M" param1="2750000"></data>
-                <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
-            </FPS>
-            <FPS value="90">
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_QUOTA_PCT" param1="10"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="4"></data>
-                <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="1"></data>
-                <data cmd="PERF_RES_FPS_FBT_GCC_ENQ_BOUND_THRS" param1="35"></data>
-                <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="30"></data>
-                <data cmd="PERF_RES_GPU_GED_MARGIN_MODE" param1="130"></data>
+              <WINDOW mode="Common">
+                     <data cmd="PERF_RES_FPS_FPSGO_CONTROL_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FSTBV2_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_RESCUE_SECOND_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_THERMAL_POLICY" param1="0"></data>
+                     <data cmd="PERF_RES_SCHED_CORE_CTL_POLICY_ENABLE" param1="0"></data>
+                     <data cmd="PERF_RES_FPS_FBT_FILTER_FRAME_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_SEPARATE_AA_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_VIP_FOLLOW_GH" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_TUNEPOINT_ML_TH_BY_PID" param1="10"></data>
+                     <data cmd="PERF_RES_FPS_FBT_TUNEPOINT_BM_TH_BY_PID" param1="40"></data>
+                     <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_OTHER_BY_PID" param1="100"></data>
+                     <data cmd="PERF_RES_FPS_FBT_BOOST_LR_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="1"></data>
+                     <data cmd="PERF_RES_NET_BT_AUDIO_LOW_LATENCY" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_RESCUE_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P_BY_PID" param1="0"></data>
+                     <data cmd="PERF_RES_FPS_FBT_CHECK_BUFFER_QUOTA_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_GCC_ENABLE_BY_PID" param1="2"></data>
+                     <data cmd="PERF_RES_FPS_FBT_SECOND_NUM_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_SCHED_IGNORE_IDLE_UTIL_CTRL" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_BOOST_VIP_BY_PID" param1="2"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_AA_B_MINUS_IDLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_FORCE_NO_SUB_QUE_DEQUE_PERIOD" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_FORCE_SET_PERF_MIN" param1="50"></data>
+                     <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_ENABLE" param1="0"></data>
+                     <data cmd="PERF_RES_SCHED_RUNNABLE_BOOST" param1="0"></data>
+                     <data cmd="PERF_RES_SCHED_DPT_CTRL" param1="0"></data>
+                     <data cmd="PERF_RES_FPS_FBT_TARGET_T_UP_BOUND_BY_PID" param1="150"></data>
+                     <data cmd="PERF_RES_FPS_FBT_BOOST_AFFINITY_BY_PID" param1="4"></data>
+                     <data cmd="PERF_RES_FPS_FBT_VIP_THROTTLE_BY_PID" param1="1500"></data>
+                     <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ2CAP_BY_PID" param1="2000000"/>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ2CAP_BY_PID" param1="2350000"/>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ2CAP_M_BY_PID" param1="1400000"/>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ2CAP_M_BY_PID" param1="1600000"/>
+                     <data cmd="PERF_RES_GPU_FREQ_MAX" param1="20"/>
+                     <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1000000"></data>
+                     <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="1800000"></data>
+                     <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2750000"></data>
+              </WINDOW>
             </FPS>
         </Activity>
     </Package>
@@ -1819,11 +1842,81 @@ any software that is unrelated to enhancing end-user experience. -->
             </FPS>
         </Activity>
     </Package>
-    <Package name="com.android.camera">
+    <Package name="com.mxtech.videoplayer.ad">
+        <Activity name="com.mxtech.videoplayer.ad.ActivityScreen">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="700000"></data>
+                <data cmd="PERF_RES_CPUCORE_MAX_CLUSTER_2" param1="0"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+        <Package name="com.miui.videoplayer">
+        <Activity name="com.miui.video.biz.player.local.router.core.LocalPlayerActivity">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.miui.gallery">
+        <Activity name="com.miui.gallery.activity.InternalPhotoPageActivity">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.proxima.dfm">
         <Activity name="Common">
             <FPS value="Common">
-                <data cmd="PERF_RES_KSWAPD_AFFINITY" param1="32539"></data>
+              <WINDOW mode="Common">
+                     <data cmd="PERF_RES_FPS_FPSGO_CONTROL_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FSTBV2_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_RESCUE_SECOND_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_THERMAL_POLICY" param1="0"></data>
+                     <data cmd="PERF_RES_FPS_FBT_FILTER_FRAME_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_SEPARATE_AA_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_VIP_FOLLOW_GH" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_TUNEPOINT_ML_TH_BY_PID" param1="10"></data>
+                     <data cmd="PERF_RES_FPS_FBT_TUNEPOINT_BM_TH_BY_PID" param1="40"></data>
+                     <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="25"></data>
+                     <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_OTHER_BY_PID" param1="100"></data>
+                     <data cmd="PERF_RES_FPS_FBT_BOOST_LR_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_RESCUE_ENABLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_P_BY_PID" param1="-20"></data>
+                     <data cmd="PERF_RES_FPS_FBT_CHECK_BUFFER_QUOTA_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_GCC_ENABLE_BY_PID" param1="2"></data>
+                     <data cmd="PERF_RES_FPS_FBT_SECOND_NUM_BY_PID" param1="3"></data>
+                     <data cmd="PERF_RES_SCHED_IGNORE_IDLE_UTIL_CTRL" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_BOOST_VIP_BY_PID" param1="2"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_AA_B_MINUS_IDLE_BY_PID" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_FORCE_NO_SUB_QUE_DEQUE_PERIOD" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FPSGO_FORCE_SET_PERF_MIN" param1="50"></data>
+                     <data cmd="PERF_RES_FPS_FBT_TARGET_T_UP_BOUND_BY_PID" param1="150"></data>
+                     <data cmd="PERF_RES_FPS_FBT_BOOST_AFFINITY_BY_PID" param1="6"></data>
+                     <data cmd="PERF_RES_FPS_FBT_CPUMASK_HEAVY_BY_PID" param1="128"></data>
+                     <data cmd="PERF_RES_FPS_FBT_CPUMASK_SECOND_BY_PID" param1="112"></data>
+                     <data cmd="PERF_RES_FPS_FBT_CPUMASK_OTHERS_BY_PID" param1="127"></data>
+                     <data cmd="PERF_RES_FPS_FBT_VIP_THROTTLE_BY_PID" param1="1500"></data>
+                     <data cmd="PERF_RES_GPU_FREQ_MAX" param1="12"></data>
+                     <data cmd="PERF_RES_FPS_FBT_CEILING_ENABLE" param1="1"></data>
+                     <data cmd="PERF_RES_FPS_FBT_EXPECTED_FPS_MARGIN_BY_PID" param1="7"></data>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ2CAP_BY_PID" param1="2000000"></data>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ2CAP_BY_PID" param1="2250000"></data>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ2CAP_M_BY_PID" param1="1600000"></data>
+                     <data cmd="PERF_RES_FPS_FBT_LIMIT_RFREQ2CAP_M_BY_PID" param1="1700000"></data>
+                     <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="1100000"></data>
+                     <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="1900000"></data>
+                     <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="2750000"></data>
+              </WINDOW>
             </FPS>
         </Activity>
     </Package>
 </WHITELIST>
+

@@ -95,12 +95,5 @@
         <format>enable:1,disable:0</format>
         <setting>0</setting>
     </feature>
-
-    <feature>MDdisableBDS
-        <version>1.0</version>
-        <config>1</config>
-        <format>Disable:0, Enable:1</format>
-        <setting>1</setting>
-    </feature>
-
+    
 </mnl_config>

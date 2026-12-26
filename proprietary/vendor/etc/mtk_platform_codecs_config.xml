@@ -2,9 +2,31 @@
 <!--
 -->
 <MediaCodecs>
+    <Resources>
+        <!-- decoder id starting from 0x1000 and encoder id starting from 0x1010  > -->
+        <!-- amount is the total capcity of resource -->
+        <Video name="max.decoder.instances.count"
+               amount="15" />
+        <Video name="max.decoder.secure.instances.count"
+               amount="15" />
+        <Video name="max.encoder.instances.count"
+               amount="15" />
+        <Video name="max.encoder.secure.instances.count"
+               amount="10" />
+        <Video name="max.encoder.heif.instances.count"
+               amount="2" />
+        <!-- 4096 * 2176 * 60 -->
+        <Video name="max.decoder.throughput"
+               amount="534773760" />
+        <!-- 3840 * 2176 * 60 -->
+        <Video name="max.encoder.throughput"
+               amount="501350400" />
+    </Resources>
     <Decoders>
         <Video name="color.converter"
                alwaysColorConvertChecker="true" />
+        <Video name="buffer.manager"
+               isBufferManagerFenceNotAllowed="true" />
         <Video name="cpu.boost.mode"
                cluster="0"
                minFrequency="700000" />
@@ -12,15 +34,12 @@
         <Video name="cpu.boost.multiple.instances"
                cluster="0,1,2"
                minFrequency="2000000,2750000,1200000" />
-        <Video name="cpu.boost.dolby.4k60fps"
+       <Video name="cpu.boost.dolby.4k60fps"
                cluster="0,1,2"
-               minFrequency="2000000,2750000,1500000" />
-         <Video name="cpu.boost.720p180"
+               minFrequency="2000000,2750000,1200000" />
+        <Video name="cpu.boost.720p180"
                cluster="0,1"
                minFrequency="2000000,2000000" />
-         <Video name="cpu.boost.720p85"
-               cluster="0,1"
-               minFrequency="1000000,1000000" />
         <Video name="c2.mtk.mpeg4.decoder"
                type="video/mp4v-es"
                driverIntf="v4l2"
@@ -42,7 +61,8 @@
                type="video/hevc"
                driverIntf="v4l2"
                maxConcurrentInstances="15"
-               metaBufferSize="4096" />
+               metaBufferSize="4096"
+               hdr10plusSupported="false" />
         <Video name="c2.mtk.hevc.decoder.secure"
                type="video/hevc"
                driverIntf="v4l2"
@@ -68,7 +88,9 @@
                type="video/av01"
                driverIntf="v4l2"
                maxConcurrentInstances="15"
-               maxInputBufferSize="12582912" />
+               maxInputBufferSize="12582912"
+               hdr10plusSupported="false"
+               metaBufferSize="4096" />
         <Video name="c2.mtk.av1.decoder.secure"
                type="video/av01"
                driverIntf="v4l2"

@@ -14,11 +14,23 @@
         Target1="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"
         Target2="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"/>
     </LaunchBreak>
-    <CameraBreak>
+    <ResumeBreak>
         <Freqinfo
         Target0="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"
         Target1="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"
         Target2="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"/>
+    </ResumeBreak>
+    <ActswitchBreak>
+        <Freqinfo
+        Target0="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"
+        Target1="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"
+        Target2="boost:1 cpu0:2000000 cpu4:3000000 cpu7:3100000 cpumask:ff"/>
+    </ActswitchBreak>
+    <CameraBreak>
+        <Freqinfo
+        Target0="boost:1 cpu0:2100000 cpu4:3000000 cpu7:3500000 cpumask:ff"
+        Target1="boost:1 cpu0:2100000 cpu4:3000000 cpu7:3500000 cpumask:ff"
+        Target2="boost:1 cpu0:2100000 cpu4:3000000 cpu7:3500000 cpumask:ff"/>
     </CameraBreak>
     <MfpBreak>
         <Freqinfo

@@ -13,7 +13,6 @@ if [ "$default_soc_prop" == "" ]; then
 	soc_val=$(cat /sys/devices/soc0/soc_id)
 	/vendor/bin/setprop ro.vendor.soc.model ${soc_val}
 else
-	/vendor/bin/setprop ro.vendor.soc.model ${default_soc_prop}
 	soc_val="$default_soc_prop"
 fi
 
@@ -25,7 +24,7 @@ fi
 
 soc_part_val=$(cat /proc/device-tree/model-part-name 2>/dev/null)
 if [ -z "$soc_part_val" ]; then
-        soc_part_val=${soc_val}
+    soc_part_val=${soc_val}
 fi
 /vendor/bin/setprop ro.vendor.soc.model.part_name ${soc_part_val}
 

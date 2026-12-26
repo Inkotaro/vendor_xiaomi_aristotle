@@ -842,4 +842,11 @@
         <MaxValue>1</MaxValue>
         <MinValue>0</MinValue>
     </CMD>
+    <CMD name="PERF_RES_FPS_FPSGO_CONTROL" id="0x02004300">
+        <Entry path="/sys/kernel/fpsgo/composer/fpsgo_control"></Entry>
+        <Compare>more</Compare>
+        <MaxValue>1</MaxValue>
+        <MinValue>0</MinValue>
+        <DefaultValue>0</DefaultValue>
+    </CMD>
 </CONTABLE>

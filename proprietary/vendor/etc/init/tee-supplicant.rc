@@ -2,14 +2,12 @@
 service tee-supplicant /vendor/bin/tee-supplicant
     class core
     user system
-    group system
+    group system secure_element nfc
     capabilities SYS_RAWIO
     disabled
 
 
-# /mnt/vendor/persist is mounted during the fs phase.  Starting MiTEE from the
-# same trigger is ordering-dependent and can run before that mount completes.
-on post-fs
+on fs
     write /proc/bootprof "init tee-supplicant"
    # set SELinux security contexts on upgrade or policy update
     restorecon_recursive /mnt/vendor/persist
@@ -30,6 +28,6 @@ on post-fs
     enable vendor.keymint-mitee
     start tee-supplicant
     mkdir /mnt/vendor/persist/data 0755 system system
+    mkdir /mnt/vendor/persist/fdsd 0755 system system
     setprop vendor.teefs_state ready
-    start vendor.keymint-mitee
     setprop ro.hardware.gatekeeper mitee

@@ -9,13 +9,13 @@
         <!-- for aurisys_scene playback streamout primary -->
         <aurisys_scenario aurisys_scenario="AURISYS_SCENARIO_DSP_PRIMARY">
             <downlink_library_name_list digital_gain_lib_name="">
-                <library name="aurisys_demo"/>
+                <library name="none"/>
             </downlink_library_name_list>
         </aurisys_scenario>
         <!-- for aurisys_scene playback streamout deepbuf -->
         <aurisys_scenario aurisys_scenario="AURISYS_SCENARIO_DSP_DEEP_BUF">
             <downlink_library_name_list digital_gain_lib_name="">
-                <library name="aurisys_demo"/>
+                <library name="none"/>
             </downlink_library_name_list>
         </aurisys_scenario>
         <!-- for aurisys_scene phone call -->
@@ -64,7 +64,7 @@
         <!-- for aurisys_scene muic for muisc mixed streamout -->
         <aurisys_scenario aurisys_scenario="AURISYS_SCENARIO_DSP_MUSIC">
             <downlink_library_name_list digital_gain_lib_name="">
-                <library name="aurisys_demo"/>
+                <library name="none"/>
             </downlink_library_name_list>
         </aurisys_scenario>
         <!-- for aurisys_scene call final for sph final process -->

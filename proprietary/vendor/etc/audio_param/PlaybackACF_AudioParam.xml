@@ -15,14 +15,14 @@
       <Param name="bes_loudness_L_bpf_fc" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_L_bpf_bw" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_L_bpf_gain" value="0,0,0,0,0,0,0,0"/>
-      <Param name="bes_loudness_R_hpf_fc" value="0x190"/>
-      <Param name="bes_loudness_R_hpf_order" value="0x2"/>
+      <Param name="bes_loudness_R_hpf_fc" value="0x0"/>
+      <Param name="bes_loudness_R_hpf_order" value="0x0"/>
       <Param name="bes_loudness_R_lpf_fc" value="0x0"/>
       <Param name="bes_loudness_R_lpf_order" value="0x0"/>
       <Param name="bes_loudness_R_bpf_fc" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_R_bpf_bw" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_R_bpf_gain" value="0,0,0,0,0,0,0,0"/>
-      <Param name="bes_loudness_Sep_LR_Filter" value="0x1"/>
+      <Param name="bes_loudness_Sep_LR_Filter" value="0x0"/>
       <Param name="bes_loudness_WS_Gain_Max" value="0x0"/>
       <Param name="bes_loudness_WS_Gain_Min" value="0x0"/>
       <Param name="bes_loudness_Filter_First" value="0x0"/>
@@ -52,14 +52,14 @@
       <Param name="bes_loudness_L_bpf_fc" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_L_bpf_bw" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_L_bpf_gain" value="0,0,0,0,0,0,0,0"/>
-      <Param name="bes_loudness_R_hpf_fc" value="0x190"/>
-      <Param name="bes_loudness_R_hpf_order" value="0x2"/>
+      <Param name="bes_loudness_R_hpf_fc" value="0x0"/>
+      <Param name="bes_loudness_R_hpf_order" value="0x0"/>
       <Param name="bes_loudness_R_lpf_fc" value="0x0"/>
       <Param name="bes_loudness_R_lpf_order" value="0x0"/>
       <Param name="bes_loudness_R_bpf_fc" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_R_bpf_bw" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_R_bpf_gain" value="0,0,0,0,0,0,0,0"/>
-      <Param name="bes_loudness_Sep_LR_Filter" value="0x1"/>
+      <Param name="bes_loudness_Sep_LR_Filter" value="0x0"/>
       <Param name="bes_loudness_WS_Gain_Max" value="0x0"/>
       <Param name="bes_loudness_WS_Gain_Min" value="0x0"/>
       <Param name="bes_loudness_Filter_First" value="0x0"/>
@@ -89,14 +89,14 @@
       <Param name="bes_loudness_L_bpf_fc" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_L_bpf_bw" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_L_bpf_gain" value="0,0,0,0,0,0,0,0"/>
-      <Param name="bes_loudness_R_hpf_fc" value="0x190"/>
-      <Param name="bes_loudness_R_hpf_order" value="0x2"/>
+      <Param name="bes_loudness_R_hpf_fc" value="0x0"/>
+      <Param name="bes_loudness_R_hpf_order" value="0x0"/>
       <Param name="bes_loudness_R_lpf_fc" value="0x0"/>
       <Param name="bes_loudness_R_lpf_order" value="0x0"/>
       <Param name="bes_loudness_R_bpf_fc" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_R_bpf_bw" value="0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0"/>
       <Param name="bes_loudness_R_bpf_gain" value="0,0,0,0,0,0,0,0"/>
-      <Param name="bes_loudness_Sep_LR_Filter" value="0x1"/>
+      <Param name="bes_loudness_Sep_LR_Filter" value="0x0"/>
       <Param name="bes_loudness_WS_Gain_Max" value="0x0"/>
       <Param name="bes_loudness_WS_Gain_Min" value="0x0"/>
       <Param name="bes_loudness_Filter_First" value="0x0"/>
