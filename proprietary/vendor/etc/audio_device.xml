@@ -8,7 +8,7 @@
         <versioncontrol value="1.01">
         </versioncontrol>
         <!-- SmartPA Preload Start -->
-        <kctl name="aw_dev_0_prof" value="Receiver" />
+        <kctl name="aw_dev_0_prof" value="Music" />
         <kctl name="aw_dev_0_switch" value="Disable" />
         <kctl name="aw_dev_1_prof" value="Music" />
         <kctl name="aw_dev_1_switch" value="Disable" />
@@ -45,7 +45,7 @@
         <path name="RCV_OUT_DEVICE_CTRL_PRE_PMU" value="turnoff">
             <kctl name="aw_dev_1_switch" value="Disable" />
             <kctl name="aw_dev_0_switch" value="Disable" />
-            <kctl name="aw_dev_0_prof" value="Receiver" />
+            <kctl name="aw_dev_0_prof" value="Music" />
         </path>
         <path name="SPK_OUT_DEVICE_CTRL_PRE_PMU" value="turnon">
             <kctl name="aw_dev_0_prof" value="Music" />
@@ -55,7 +55,7 @@
         </path>
         <path name="SPK_OUT_DEVICE_CTRL_PRE_PMU" value="turnoff">
             <kctl name="aw_dev_0_switch" value="Disable" />
-            <kctl name="aw_dev_0_prof" value="Receiver" />
+            <kctl name="aw_dev_0_prof" value="Music" />
             <kctl name="aw_dev_1_switch" value="Disable" />
             <kctl name="aw_dev_1_prof" value="Music" />
         </path>
@@ -69,7 +69,7 @@
             <kctl name="aw_dev_1_switch" value="Disable" />
             <kctl name="aw_dev_1_prof" value="Music" />
             <kctl name="aw_dev_0_switch" value="Disable" />
-            <kctl name="aw_dev_0_prof" value="Receiver" />
+            <kctl name="aw_dev_0_prof" value="Music" />
         </path>
        <!-- 2-in-1 speaker output-->
         <path name="two_in_one_speaker_output" value="turnon">
@@ -80,13 +80,13 @@
         <path name="speaker_output_top" value="turnon">
             <kctl name="DAC In Mux" value="Normal Path" />
             <kctl name="LOL Mux" value="Playback" />
-            <kctl name="aw_dev_0_prof" value="Receiver" />
+            <kctl name="aw_dev_0_prof" value="Music" />
             <kctl name="aw_dev_0_switch" value="Enable" />
 			<kctl name="aw_dev_1_switch" value="Disable" />
         </path>
         <path name="speaker_output_top" value="turnoff">
             <kctl name="LOL Mux" value="Open" />
-            <kctl name="aw_dev_0_prof" value="Receiver" />
+            <kctl name="aw_dev_0_prof" value="Music" />
             <kctl name="aw_dev_0_switch" value="Disable" />
 			<kctl name="aw_dev_1_switch" value="Disable" />
         </path>
