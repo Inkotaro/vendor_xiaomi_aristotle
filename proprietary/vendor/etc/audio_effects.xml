@@ -34,8 +34,6 @@
         <!-- DOLBY VQE -->
         <library name="vqe" path="libswvqe_3_8_5.so"/>
         <!-- DOLBY END -->
-        <!--Audio-add Misound -->
-        <library name="mispatializer" path="libspatializer.so"/>
     </libraries>
 
     <!-- list of effects to load.
@@ -91,8 +89,6 @@
         <!-- DOLBY VQE -->
         <effect name="vqe" library="vqe" uuid="64a0f614-7fa4-48b8-b081-d59dc954616f"/>
         <!-- DOLBY END -->
-        <!--Audio-add Misound -->
-        <effect name="mispatializer" library="mispatializer" uuid="bb8c97a8-cc6c-11ec-9d64-0242ac120002"/>
     </effects>
 
     <!-- Audio pre processor configurations.

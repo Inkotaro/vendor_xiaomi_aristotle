@@ -48,7 +48,7 @@
             <kctl name="aw_dev_0_prof" value="Receiver" />
         </path>
         <path name="SPK_OUT_DEVICE_CTRL_PRE_PMU" value="turnon">
-            <kctl name="aw_dev_0_prof" value="Receiver" />
+            <kctl name="aw_dev_0_prof" value="Music" />
             <kctl name="aw_dev_0_switch" value="Enable" />
             <kctl name="aw_dev_1_prof" value="Music" />
             <kctl name="aw_dev_1_switch" value="Enable" />
